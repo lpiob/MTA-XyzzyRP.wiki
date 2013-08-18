@@ -40,6 +40,44 @@ Po czym łączymy się tam naszym ulubionym klientem FTP i:
 
 3. Katalog modules/ z repozytorium wgrywany do katalogu mods/deathmatch/modules/
 
-4. Łączymy pliki mtaserver.conf z repozytorium z tym który znajduje się w FTP. Należy zachować podany adres IP, port serwera oraz port HTTP.
+4. Wgrywamy plik mtaserver.conf z repozytorium w miejsce tego, który znajduje się na FTP. W przypadku hostingu ServerProject mamy o tyle fajną sytuację, że nie musimy się przejmować wpisywaniem adresów ip i innych ustawień - zostanie to zrobione automatycznie przy starcie serwera.
 
-5. Edytujemy pliki mods/deathmatch/resources/[XyzzyRP]/DB/sql.lua oraz mods/deathmatch/resources/[XyzzyRP]/DB2/sql.lua i wprowadzamy tam spisane wcześniej dane do bazy danych.
+5. Pliki acl.xml i internal.db z katalogu opt/ przegrywamy od razu do mods/deathmatch/. Plik internal.db zawiera jednego użytkownika - login root hasło tester. Hasło te trzeba będzie zmienić w następnych krokach.
+
+6. Edytujemy pliki mods/deathmatch/resources/[XyzzyRP]/DB/sql.lua oraz mods/deathmatch/resources/[XyzzyRP]/DB2/sql.lua i wprowadzamy tam spisane wcześniej dane do bazy danych.
+
+DB/sql.lua:
+![DB/sql.lua](http://i.imgur.com/HOKxCV0.png)
+
+DB2/sql.lua
+![DB2/sql.lua](http://i.imgur.com/3Z6nmfm.png)
+
+7. Plik modules/mta_mysql.so z repozytorium umieszczamy w mods/deatchmatch/modules/mta_mysql.so na koncie FTP.
+
+8. Uruchamiamy serwer i dodajemy go do klienta MTA.
+
+![Serwer on-line](http://i.imgur.com/9RowhEQ.png)
+
+![On-line na liscie serwerów](http://i.imgur.com/h4ui5iT.png)
+
+# Pierwsze kroki po instalacji
+
+Konto testowe in-game:
+> login tester haslo tester
+
+Konto z pełnymi uprawnieniami w ACL:
+> /login root tester
+
+Zmiana hasła konta w ACL:
+> /chgpass root nowe_haslo
+
+Dodanie nowych użytkowników (administratorzy, support)
+> /addaccount login hasło
+
+Przypisanie ich do ACLi należy dokonać z przeglądarki internetowej lub ręcznie edytująć plik acl.xml. Domyślnie są już tam potworzone grupy Support i Administrator.
+
+Zaraz po instalacji gamemoda należy zająć się instalacją panelu WWW który pozwoli na rejestrację kont i tworzenie postaci.
+
+Ewentualne pytania odnośnie instalacji i dalszego supportu serwera proszę zadawać TYLKO pod adresem https://github.com/lpiob/MTA-XyzzyRP/issues
+
+Mile widziana pomoc przy wsparciu dla innych użytkowników tego gamemodu jak, tworzenie dokumentacji jak i rozwój kodu.
