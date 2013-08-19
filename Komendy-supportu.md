@@ -1,5 +1,3 @@
-## KOMENDY SUPPORTU:
-
 **/toggle ooc** - wyłączenie/włączenie chatu OOC (tego spod O).<br>
 
 
