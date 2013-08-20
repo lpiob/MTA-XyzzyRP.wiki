@@ -8,3 +8,4 @@ Instalacja:
 
 Obsługa serwera:
 * [[Komendy supportu]]
+* [[Komendy RCON]]
