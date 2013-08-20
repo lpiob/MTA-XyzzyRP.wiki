@@ -5,4 +5,4 @@ Lista niekompletna - w trakcie tworzenia. Edytuj tą stronę aby dopisać kolejn
 /thru [x] - przenosi postać do przodu o podaną odgległość
 /up [x] - przenosi postać do góry o podaną odległość
 
-+ wszystkie [[Komendy support]]
++ wszystkie [[Komendy supportu]]
