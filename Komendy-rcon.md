@@ -8,4 +8,21 @@ Lista niekompletna - w trakcie tworzenia. Edytuj tą stronę aby dopisać kolejn
 
 /up [x] - przenosi postać do góry o podaną odległość
 
+/xdevmodex - uruchamia tryb developerski (MTA)
+
+/gp - podaje aktualną pozycję oraz kopiuje ją do schowka
+
+/identifyelement - pozwala identyfikować elementy (gracze, pedy, pojazdy, obiekty, wszytkie elementy które mają kolizje), podaje nazwę zasobu, ID elementu i inne informacje.
+
+/bwoff - usuwa wszystkim graczom stan BW
+
+/int <id> - przenosi do podane interioru (tabela lss_interiory)
+
+/jp - nadaje jetpack
+
+/dajmi < id przedmiotu > < ilość > [podtyp] - nie używać na nieistniających id przedmiotów
+
+/veh.fix - naprawa pojazdu w którym się siedzi
+
+
 oraz wszystkie [[Komendy supportu]]
