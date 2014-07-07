@@ -1,0 +1,1 @@
+Chciał bym się spytać, jak zmienić sumę wypłat dla organizacji...?
