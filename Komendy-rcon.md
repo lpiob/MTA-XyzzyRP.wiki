@@ -24,5 +24,8 @@ Lista niekompletna - w trakcie tworzenia. Edytuj tą stronę aby dopisać kolejn
 
 /veh.fix - naprawa pojazdu w którym się siedzi
 
+/reloadskinyg - Przeładowanie skryptu lss-skiny-co (Skiny graczy bez premium/Vipa)
+
+/reloadskinyp - Przeładowanie skinów graczy premium (skrypt lss-skiny-premium)
 
 oraz wszystkie [[Komendy supportu]]
