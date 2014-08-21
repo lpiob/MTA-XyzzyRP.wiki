@@ -1,5 +1,7 @@
 # Rejestracja konta, utworzenie serwerów
 
+Filmik pomocny: https://www.youtube.com/watch?v=iBPhDlKEoeg&feature=youtu.be  (Wersja bez muzyki, jutro dodam z muzyką.)
+
 Konto rejestrujemy pod adresem: https://admin.serverproject.pl/register.php
 
 ![Rejestracja konta](http://i.imgur.com/UR77u7z.png)
