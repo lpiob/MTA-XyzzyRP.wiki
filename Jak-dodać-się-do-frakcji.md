@@ -15,3 +15,5 @@ Aby to zrobić należy:
 Po dodaniu tego wiersza wskazany gracz będzie posiadał tą rangę w tej frakcji i będzie mógł dodawać pozostałe osoby za pomocą GUI na serwerze.
 
 To, w których miejscach znajdują się markery oraz kto może nimi zarządzać znajduje się w zasobie lss-frakcje: https://github.com/lpiob/MTA-XyzzyRP/blob/master/resources/%5BXyzzyRP%5D/lss-frakcje/frakcje_zarzadzanie_c.lua#L14 - pole minrank określa od której id rangi można korzystać z markera.
+
+A tutaj filmik jak dodać się do frakcji. https://www.youtube.com/watch?v=9cf4I7rYBng&feature=youtu.be
