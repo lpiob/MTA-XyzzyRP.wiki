@@ -231,3 +231,5 @@ Pamiętajcie też, że punkty GP to ma być nagroda dla graczy, przyznawana za n
 /tsm - Służby Miejskie
 
 /twieza - najwyższy budynek w Los Santos (do stosowania CK)
+
+/tss - Służby Specjalne
