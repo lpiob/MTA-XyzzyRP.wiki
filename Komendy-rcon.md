@@ -22,11 +22,11 @@ Lista niekompletna - w trakcie tworzenia. Edytuj tą stronę aby dopisać kolejn
 
 **/dajmi < id przedmiotu > < ilość > [podtyp]** - nie używać na nieistniających id przedmiotów
 
-**/veh.fix **- naprawa pojazdu w którym się siedzi
+**/veh.fix** - naprawa pojazdu w którym się siedzi
 
 **/reloadskinyg** - Przeładowanie skryptu lss-skiny-co (Skiny graczy bez premium/Vipa)
 
-**/reloadskinyp **- Przeładowanie skinów graczy premium (skrypt lss-skiny-premium)
+**/reloadskinyp** - Przeładowanie skinów graczy premium (skrypt lss-skiny-premium)
 
 Spawn broni - komenda **/dajmi**, parametry do niej są wyjaśnione tu: https://github.com/lpiob/MTA-XyzzyRP#ekwipunek
 
