@@ -5,7 +5,7 @@ Instalacja:
 * [[Jak dodać się do frakcji]]
 * [[Jak zespawnować pierwsze auta]]
 * [[Jak ręcznie założyć konto/zmienić hasło]]
-* [[Jak dodać pojazdy frakcyjne]]
+* [Jak dodać pojazdy frakcyjne](https://github.com/lpiob/MTA-XyzzyRP/wiki/Dodawanie-pojazd%C3%B3w-frakcyjnych.)
 
 Obsługa serwera:
 * [[Komendy supportu]]
