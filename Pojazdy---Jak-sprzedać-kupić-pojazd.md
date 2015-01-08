@@ -1,0 +1,1 @@
+Witam,mam pytanie czy sprzedaż auta może się odbyć tylko jak jest H@ na serwerze czy na czym to polega ? Widziałem ten komis Titanic na Jefferson.
