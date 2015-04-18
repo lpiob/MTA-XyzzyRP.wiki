@@ -97,7 +97,7 @@
 **/podpalacz** - Tworzy na terenie nas otaczającym pożar.
 
 
-**/sluzby** - pokazuje czlonkow grakcji publicznych ktorzy sa obecnie online i na sluzbie.
+**/sluzby** - pokazuje czlonkow frakcji publicznych ktorzy sa obecnie online i na sluzbie.
 
 
 
