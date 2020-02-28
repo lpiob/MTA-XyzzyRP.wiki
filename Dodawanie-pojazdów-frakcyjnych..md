@@ -1,1 +1,8 @@
-Aby dodać pojazd frakcyjny musimy wejść do naszej bazy mysql. Następnie odszukać tabele lss_factions i znaleźć id interesującej nas frakcji, przykładowo policja id 2. Następnie musimy odnaleźć tabele lss_vehilces i dodać nowy wiersz. W id wpisujemy id pojazdu przykładowo 1, w model wpisujemy id pojazdu (ID pojazdów można znaleźć na tej stronie: http://wiki.multitheftauto.com/wiki/PL/ID_pojazd%C3%B3w ) przykładowo id 596, w linijkach c1-c4 wpisujemy kordy pojazdu. Następnie wpisujemy w linijce owning_faction wpisujemy id frakcji do której ma być przypisany pojazd.  
+# Jak dodać pojazd do frakcji
+
+Zakładając że już utworzyliśmy pojazd (jeżeli nie to link [tutaj](https://github.com/lpiob/MTA-XyzzyRP/wiki/Jak-zespawnowa%C4%87-pierwsze-auta))
+
+1. Aby dodać pojazd frakcyjny musimy wejść do naszej bazy mysql.
+2. Znajdź tabelę lss_faction i zapisz sobie ID danej frakcji (dla przykładu Policja ma id 2). 
+3. Przechodzimy do tabeli lss_vehicles i szukamy pojazdu który chcemy dopisać do wspomnianej policji.
+4. W kolumnie owning_faction wpisujemy id frakcji (czyli to nasze 2) do której ma być przypisany pojazd.  
